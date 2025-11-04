@@ -1,0 +1,19 @@
+{
+  "name": "test-repo-1",
+  "version": "1.0.0",
+  "description": "Minimal Node.js repo for testing Datadog Code Coverage onboarding",
+  "scripts": {
+    "test": "jest --coverage --coverageReporters=lcov"
+  },
+  "keywords": [
+    "datadog",
+    "code-coverage",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
+
